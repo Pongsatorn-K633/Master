@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python -c ' *)",
+      "Bash(python -c \"import pymupdf; print\\(pymupdf.__version__\\)\")",
+      "Bash(pip show *)",
+      "Bash(python -m pip show pymupdf)",
+      "Bash(python -m pip install pymupdf -q)",
+      "Bash(python -c \"import pymupdf; print\\('ok', pymupdf.__version__\\)\")",
+      "Edit(/.claude/skills/paper-memo/**)"
+    ]
+  }
+}
