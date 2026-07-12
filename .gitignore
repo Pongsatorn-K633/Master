@@ -1,0 +1,21 @@
+# ── Obsidian volatile state ──────────────────────────────
+# Pane layout and cursor position — changes constantly, noisy diffs.
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian's local trash
+.trash/
+
+# ── OS junk ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── NOT ignored, on purpose ──────────────────────────────
+# Assets/*.pdf   → PDFs ARE committed (small enough for plain git).
+#                  Uncomment the line above only if the repo must be public
+#                  or the vault grows to hundreds of papers (then prefer Git LFS).
+# .obsidian/     → the rest of the Obsidian config IS committed so a fresh
+#                  clone comes up pre-configured (plugins, hotkeys, theme).
+# .claude/       → the paper-memo skill IS committed.
