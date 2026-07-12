@@ -66,6 +66,7 @@ tags:
 
 ## TL;DR
 Molmo is a family of open-weight VLMs trained *without* distilling from proprietary VLMs, and its real contribution is PixMo — a set of new human-annotated and synthetic multimodal datasets collected without any VLM in the loop — proving you can build a frontier-class VLM from scratch on open data.
+Vision-language datasets: https://huggingface.co/collections/allenai/pixmo 
 
 - **Problem:** the strongest "open" VLMs are effectively distillations of GPT-4V/4o (they train on synthetic captions/QA from closed models), so the community lacks foundational knowledge of how to build a competitive VLM from scratch.
 - **What they did:** collect PixMo (dense speech-elicited captions, LLM-assisted free-form QA, and a novel 2D *pointing* dataset), then train a standard ViT+LLM architecture with a few tweaks (overlapping multi-crop, single-stage pre-training, attention pooling).
