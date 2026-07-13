@@ -68,10 +68,18 @@ new vault for safety).
 > and working.
 
 ### 4. Confirm the community plugins are on
-Settings → **Community plugins** → make sure the PDF/metadata importer plugin is
-installed and enabled. If a plugin's *code* didn't sync (some setups gitignore
-plugin binaries), click **Browse**, reinstall it by name, and your settings
-(which did sync) will re-apply.
+This vault needs the following community plugins installed and enabled:
+
+- **Colored Tags** — color-codes tags so they're easier to tell apart
+- **Paper Importer** — imports a paper's PDF into `Assets/` and creates its
+  metadata note in `Literature Notes/`
+- **PDF++** — annotate and work with PDFs directly inside Obsidian
+- **Surfing** — browse the web (e.g. arXiv pages) inside Obsidian
+
+Settings → **Community plugins** → check that each one is installed and
+enabled. If a plugin's *code* didn't sync (some setups gitignore plugin
+binaries), click **Browse**, reinstall it by name, and your settings (which did
+sync) will re-apply.
 
 ### 5. Point Claude Code at the vault
 Open the `Master` folder in VS Code (or `cd Master` in a terminal) and start
